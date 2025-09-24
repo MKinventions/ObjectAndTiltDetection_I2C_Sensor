@@ -42,25 +42,24 @@ uint8_t regAddr = 0x00;
 #define REG_WHO_AM_I     0x11
 #define REG_ULTRA_CONFIG 0x20
 #define REG_ULTRA_ENABLE 0x21
-#define REG_ULTRA_CMD    0x22
-#define REG_ULTRA_STATUS 0x23
-#define REG_ULTRA1_DIST  0x24
-#define REG_ULTRA2_DIST  0x25
-#define REG_ULTRA3_DIST  0x26
-#define REG_ULTRA4_DIST  0x27
+#define REG_ULTRA_STATUS 0x22
+#define REG_ULTRA1_DIST  0x23
+#define REG_ULTRA2_DIST  0x24
+#define REG_ULTRA3_DIST  0x25
+#define REG_ULTRA4_DIST  0x26
 
-#define REG_IR_ENABLE    0x28
-#define REG_IR1          0X29
-#define REG_IR2          0X30
+#define REG_IR_ENABLE    0x27
+#define REG_IR1          0X28
+#define REG_IR2          0X29
 
-#define REG_AXIS_ENABLE  0x31
-#define REG_X_AXIS       0x32
-#define REG_Y_AXIS       0x33
-#define REG_Z_AXIS       0x34
+#define REG_AXIS_ENABLE  0x30
+#define REG_X_AXIS       0x31
+#define REG_Y_AXIS       0x32
+#define REG_Z_AXIS       0x33
 
-#define REG_VOLTAGE_ENABLE 0x38
-#define REG_VOLTAGE_HIGH   0x39
-#define REG_VOLTAGE_LOW    0x40
+#define REG_VOLTAGE_ENABLE 0x34
+#define REG_VOLTAGE_HIGH   0x35
+#define REG_VOLTAGE_LOW    0x36
 
 
 // -------------------- Globals --------------------
